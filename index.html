@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#995c76">
+<title>Rishi &amp; Mamli — A love letter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="world" aria-hidden="true"><div class="world-image"></div><div class="world-glow"></div></div>
+<main id="experience" aria-label="An anniversary love letter">
+  <div class="stage" id="stage">
+    <div class="garden-art" aria-hidden="true"></div>
+    <div class="art-light" aria-hidden="true"></div>
+    <div class="stage-frame" aria-hidden="true"></div>
+    <div id="scenes"></div>
+  </div>
+</main>
+<div class="fallback-flight" aria-hidden="true">
+  <i class="fallback-butterfly f1"><b></b></i><i class="fallback-butterfly f2"><b></b></i>
+  <i class="fallback-butterfly f3"><b></b></i><i class="fallback-butterfly f4"><b></b></i>
+  <i class="fallback-butterfly f5"><b></b></i><i class="fallback-butterfly f6"><b></b></i>
+  <i class="fallback-butterfly f7"><b></b></i><i class="fallback-butterfly f8"><b></b></i>
+</div>
+<canvas id="atmosphere" aria-hidden="true"></canvas>
+<header class="topbar">
+  <button class="motion-toggle" id="motion-toggle" type="button" aria-label="Motion on, tap to turn animations off" aria-pressed="true"><span aria-hidden="true">✦</span> <span id="motion-label">Motion on</span></button>
+  <button class="sound" id="sound" type="button" aria-label="Play music" aria-pressed="false"><span aria-hidden="true">♫</span></button>
+</header>
+<nav id="dots" aria-label="Love story chapters"></nav>
+<footer class="controls">
+  <button id="previous" type="button" aria-label="Previous chapter" hidden>⌃</button>
+  <button class="swipe" id="swipe" type="button" aria-label="Swipe up to open"><span class="chevron" aria-hidden="true">⌃</span><span id="swipe-label">Swipe up to open</span></button>
+</footer>
+<div id="announcement" class="sr-only" aria-live="polite"></div>
+<audio id="music" loop preload="auto" src="music/background.mp3"></audio>
+<script src="content.js"></script>
+<script src="settings.js"></script>
+<script src="app.js"></script>
+<script src="garden.js"></script>
+</body>
+</html>
